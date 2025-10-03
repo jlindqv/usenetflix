@@ -1,0 +1,15 @@
+<settings>
+    <category label="General">
+        <setting id="nzb_path" type="folder" label="NZB-folder" default="" />
+        <setting id="tmdb_api_key" type="text" label="TMDb API Key" default="" />
+        <setting id="show_api_key_help" type="bool" label="Show help about API keys on startup" default="true" />
+        <setting id="auto_clean_db" type="bool" label="Automatic database cleanup on start" default="true" />
+        <setting id="show_admin_tools" type="bool" label="Show admin-tools (Refresh DB etc)" default="false" />
+    </category>
+    <category label="SABnzbd">
+        <setting id="sabnzbd_host" type="text" label="SabNzbd host" default="" />
+        <setting id="sabnzbd_api_key" type="text" label="SabNzbd API Key" default="" />
+        <setting id="default_category" type="text" label="Default Category" default="movies" />
+        <setting id="category_mapping" type="text" label="Category-mapping" default="uhd:2160p,4k;hd:1080p,720p" />
+    </category>    
+</settings>

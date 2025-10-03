@@ -1,0 +1,22 @@
+# category_mapping.txt.example
+# 
+# This file defines how filename tags map to SABnzbd categories.
+# Each line follows the format:
+#
+#     category_name:tag1,tag2,tag3
+#
+# The first matched tag in a filename will determine the category.
+# Lines starting with # are ignored.
+
+uhd:2160p,uhd,4k
+hd:1080p,720p
+tv:hdtv,s01e,s02e,season
+kids:kids,family,animation
+anime:anime,japan,subbed
+documentary:docu,documentary
+music:concert,music,flac
+swedish:swesub,swedish
+
+# You can add or modify these categories as needed.
+# Example:
+# comedy:funny,lol,comedy

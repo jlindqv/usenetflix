@@ -1,0 +1,28 @@
+<addon id="plugin.video.usenetflix"
+       name="UsenetFlix"
+       version="1.0.0"
+       provider-name="Jimmy Lindqvist">
+
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+
+  <extension point="xbmc.addon.metadata">
+    <summary>Browse a folder with nzb-files and send them to SABnzbd</summary>
+    <description>
+      UsenetFlix lets you browse a folder with NZB files as if they were real movies inside Kodi. Click on a file to send it to SABnzbd.<br /><br />
+      You can set your tmdb_api_key and sabnzbd_api_key by placing the files <b>tmdb_api_key.txt</b> and <b>sabnzbd_api_key.txt</b> in your NZB folder.<br /><br />
+      This way, you avoid typing long API keys using Kodi’s interface.
+    </description>
+    <platform>all</platform>
+    <language>en</language>
+    <license>MIT</license>
+    <source>https://github.com/jlindqv/usenetflix</source>
+    <website>https://github.com/jlindqv/usenetflix</website>
+    <news>Initial release.</news>
+  </extension>
+</addon>

@@ -1,0 +1,4 @@
+# SABnzbd API Key / Host
+# Copy this file to sabnzbd_api_key.txt and insert your API key.
+# You can optionally use the format <api-key>@<host>, e.g.:
+# MYSECRETAPIKEY@192.168.0.10:8080

@@ -1,0 +1,54 @@
+# Virtual environment folder (commonly used for Python venv)
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging folders
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs and reports
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Translations
+*.mo
+*.pot
+
+# Kodi specific (temporary files, logs, cache)
+.kodi_cache/
+.kodi_logs/
+.kodi_temp/
+
+# macOS files
+.DS_Store
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python debugger files
+.pydevproject
+.project
+
+# Other OS or editor-specific files
+Thumbs.db
+desktop.ini
